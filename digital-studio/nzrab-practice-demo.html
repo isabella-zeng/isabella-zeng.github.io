@@ -1,0 +1,324 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="NZRAB 注册准备工作簿。练习施工、采购与合同判断，记录项目证据。">
+<title>NZRAB 建筑师注册实务练习</title>
+<style>
+:root{--ink:#202521;--muted:#5c645b;--paper:#f7f6f1;--white:#fffefa;--line:#dedfd5;--green:#203d32;--dark:#172b24;--lime:#dbea9b;--wash:#edf0e5;--orange:#a6492d;font-family:"Instrument Sans","PingFang SC","Microsoft YaHei",system-ui,sans-serif;color:var(--ink);background:var(--paper)}
+*{box-sizing:border-box}body{margin:0}a{color:inherit;text-decoration:none}button,input,textarea,select{font:inherit}button,select,summary{cursor:pointer}button:disabled{opacity:.55;cursor:wait}a:focus-visible,button:focus-visible,textarea:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid #8baf54;outline-offset:3px}h1,h2,h3,p{margin:0}p{line-height:1.75}small{font-size:12px}hr{border:0;border-top:1px solid var(--line)}
+.layout{display:grid;grid-template-columns:220px minmax(0,1fr);min-height:100vh}.rail{background:var(--dark);color:#dfe5d9;display:flex;flex-direction:column;padding:31px 19px;position:sticky;top:0;height:100vh}.brand{display:flex;align-items:center;gap:12px;padding:0 9px 38px;font-size:22px;letter-spacing:.08em;font-weight:800;color:white}.brand small{display:block;margin-top:3px;letter-spacing:.13em;color:#b5c2b4;font-weight:500}.mark{background:var(--lime);color:var(--dark);display:grid;place-items:center;width:38px;height:38px;font-size:24px;letter-spacing:0}.rail nav{display:grid;gap:5px}.rail nav a{display:flex;align-items:center;gap:13px;padding:12px;border:1px solid transparent;border-radius:5px;font-size:14px}.rail nav a span{width:18px;font-size:17px;color:#afc2ab}.rail nav a:hover,.rail nav a[aria-current]{background:#2a4639;border-color:#456052;color:white}.rail nav a[aria-current] span{color:var(--lime)}.rail-foot{margin-top:auto;padding:15px 9px 0;border-top:1px solid #405349;font-size:12px}.rail-foot span{display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--lime);margin-right:5px}.rail-foot small{display:block;color:#a9b9aa;margin-top:7px}
+.top{height:65px;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;align-items:center;padding:0 39px;color:var(--muted);font-size:13px;gap:10px}.top b{margin:0 8px;color:#a2a69b}.top #crumb{color:var(--ink);font-weight:650}main{max-width:1310px;margin:auto;padding:35px 39px 45px}.loading{padding:35px}footer{border-top:1px solid var(--line);padding:17px 39px;display:flex;justify-content:space-between;gap:12px;color:var(--muted);font-size:11px}
+.title{display:flex;justify-content:space-between;gap:16px;align-items:end;margin-bottom:24px}.title h1{font-size:clamp(24px,3vw,40px);letter-spacing:-.06em;line-height:1.18;margin-bottom:8px}.title p{color:var(--muted);font-size:14px}.mono{font-family:"IBM Plex Mono",ui-monospace,monospace;letter-spacing:.07em;font-size:11px}.section{margin-top:28px}.section-head{display:flex;justify-content:space-between;align-items:center;gap:14px;margin-bottom:13px}.section-head h2{font-size:20px;letter-spacing:-.04em}.section-head a,.text-link{font-size:13px;color:#2e5643;font-weight:750}.text-link:hover,.section-head a:hover{text-decoration:underline}
+.hero{position:relative;overflow:hidden;background:var(--green);color:white;min-height:278px;padding:26px 30px;display:flex;align-items:center;border-radius:8px;isolation:isolate}.hero>div:first-child{z-index:1;max-width:650px}.hero .mono{color:var(--lime);margin-bottom:12px}.hero h2{font-size:clamp(23px,3vw,35px);letter-spacing:-.05em;margin-bottom:12px}.hero p{max-width:600px;color:#e4ece3;font-size:14px;margin-bottom:18px}.blueprint{pointer-events:none;position:absolute;z-index:-1;inset:0 0 0 51%;opacity:.62;background:linear-gradient(90deg,var(--green),transparent 80%),repeating-linear-gradient(90deg,transparent 0 28px,#67877666 28px 29px),repeating-linear-gradient(0deg,transparent 0 28px,#67877666 28px 29px)}.blueprint i{display:block;position:absolute;border:1px solid #8cb49a;width:48%;height:51%;right:11%;top:24%;box-shadow:inset 0 0 0 8px var(--green),inset 0 0 0 9px #8cb49a}.blueprint i:before,.blueprint i:after{content:"";position:absolute;border:1px solid #8cb49a;width:50%;height:52%;bottom:-12%;left:-19%}.blueprint i:after{bottom:auto;left:auto;top:-16%;right:-15%;height:44%;width:42%}
+.button{display:inline-flex;align-items:center;justify-content:center;gap:9px;background:var(--dark);color:#fff;border:1px solid var(--dark);border-radius:5px;padding:9px 13px;font-weight:700;font-size:13px;line-height:1.35}.button:hover{filter:brightness(1.18)}.button.lime{background:var(--lime);border-color:var(--lime);color:var(--dark)}.button.light{background:var(--white);color:var(--green);border-color:var(--line)}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:11px}.tag{display:inline-flex;padding:4px 8px;background:var(--wash);border-radius:3px;color:#365242;font-size:11px;font-weight:650;align-items:center}.hero .tag{background:#39594a;color:#edf5e6}.tag.bad{background:#fae9df;color:#923d26}.tag.good{background:#dcebdc;color:#2c5a41}
+.metrics{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:15px 0 0}.metric,.panel,.case-card,.note-item{background:var(--white);border:1px solid var(--line);border-radius:7px}.metric{padding:14px 16px}.metric b{display:block;font-size:29px;line-height:1.1;letter-spacing:-.07em;margin-bottom:7px;color:var(--green)}.metric span,.meta{font-size:12px;color:var(--muted)}.panel{padding:19px}.case-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}.case-card{display:flex;flex-direction:column;padding:16px;min-height:185px}.case-card:hover{border-color:#8da490}.case-card h3{font-size:17px;line-height:1.45;margin:2px 0 6px}.case-card p{font-size:13px;color:var(--muted);display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden;margin-bottom:11px}.card-foot{display:flex;align-items:center;justify-content:space-between;margin-top:auto;font-size:12px;color:#496555;gap:4px}.split{display:grid;grid-template-columns:1.35fr 1fr;gap:12px}.row{display:flex;gap:12px;align-items:center;flex-wrap:wrap}.between{justify-content:space-between}.panel h2,.panel h3{margin-bottom:10px}.panel p{font-size:14px}.muted{color:var(--muted)}.eyebrow{color:#496555;margin-bottom:7px;font-weight:750}
+.filters{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;margin-bottom:17px}.filters label,label.field{display:grid;gap:6px;font-size:13px;font-weight:650;color:var(--green)}select,input,textarea{width:100%;color:var(--ink);background:var(--white);border:1px solid #c7cfc2;border-radius:5px;padding:9px 11px}textarea{resize:vertical;min-height:105px;line-height:1.65}input[type=checkbox]{width:auto;accent-color:var(--green)}.field{margin:12px 0}.hint{font-size:12px!important;color:var(--muted);margin:7px 0}.q{margin:12px 0}.q h3{font-size:16px}.qnum{color:#4e6c57;font-size:12px;margin-right:8px}.answer{background:#f0f3e9;border-radius:5px;padding:12px 14px;margin:10px 0}.answer summary{font-size:14px;font-weight:750;color:var(--green)}.answer p{margin-top:8px}.q select{width:auto;max-width:100%}.checklist{display:grid;gap:9px;margin:11px 0}.checklist label{font-size:14px}.source-list{list-style:none;margin:0;padding:0}.source-list li+li{border-top:1px solid var(--line)}.source-list a{display:block;padding:10px 0;color:#365a46;font-size:14px;font-weight:650}.source-list a:hover{text-decoration:underline}.note-item{padding:13px;margin-bottom:8px;display:block}.note-item:hover{border-color:#8da490}.note-item b{display:block;margin-bottom:4px}.table-list{display:grid;gap:9px}.review-entry h3{font-size:16px;margin-top:8px}.warning{color:#923d26}.sticky-link{margin-bottom:18px;display:inline-block}.case-meta{margin-bottom:12px}.status{font-size:12px;color:#497058}.spacer{margin-top:15px}.empty{padding:24px;color:var(--muted);font-size:14px}.note-grid{display:grid;grid-template-columns:minmax(245px,.75fr) 1.25fr;gap:14px}.question-layout{display:grid;grid-template-columns:minmax(0,1fr) 310px;gap:14px;align-items:start}.side-stack{display:grid;gap:12px}
+@media(max-width:1050px){.layout{grid-template-columns:170px minmax(0,1fr)}.rail{padding-inline:12px}main,.top,footer{padding-inline:24px}.case-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.question-layout{grid-template-columns:1fr}}
+@media(max-width:690px){.layout{display:block}.rail{height:auto;position:static;padding:12px 14px}.brand{padding:0 0 9px;font-size:17px}.brand small{display:inline;margin-left:7px}.mark{width:30px;height:30px;font-size:19px}.rail nav{display:flex;flex-wrap:wrap;gap:3px}.rail nav a{font-size:12px;padding:6px 7px;gap:4px}.rail nav a span{width:auto;font-size:12px}.rail-foot{display:none}.top{height:44px}.top,main,footer{padding-inline:14px}main{padding-top:22px}.hero{padding:20px;min-height:255px}.hero p{font-size:13px}.metrics{grid-template-columns:1fr 1fr}.split,.note-grid{grid-template-columns:1fr}.filters{grid-template-columns:1fr 1fr}.title{align-items:start}.title .mono{display:none}.case-grid{grid-template-columns:1fr}footer{display:grid}}
+
+</style><script type="module">
+const sources = {
+ nzrab:['NZRAB · Pathway 1 与 Case Study','https://nzrab.org.nz/c/Pathway-1-alt'],
+ policy:['NZRAB · 政策与案例脱敏资料','https://nzrab.org.nz/c/Key-Documents'],
+ rules:['NZ Legislation · Registered Architects Rules 2006','https://legislation.govt.nz/secondary-legislation/pco-drafted/2006/161/en/2025-07-01.pdf'],
+ standard:['Standards NZ · NZS 3910:2023 指南','https://www.standards.govt.nz/home/nzs-3910-2023-reference-guide'],
+ old:['Engineering NZ · NZS 3910:2013 与 2023 角色说明','https://www.engineeringnz.org/public-tools/engineer-to-the-contract-panel/faqs/'],
+ roles:['Crown Infrastructure Delivery · CA / IC 角色实例','https://www.crowninfrastructuredelivery.govt.nz/news-and-media/new-nzs3910-contract-adopted-for-auckland-district-court-remediation'],
+ cca:['NZ Legislation · Construction Contracts Act 2002','https://www.legislation.govt.nz/act/public/2002/46/en/latest/'],
+ act:['NZ Legislation · Building Act 2004','https://www.legislation.govt.nz/act/public/2004/72/en/latest/'],
+ consent:['MBIE · Building consent 变更','https://www.building.govt.nz/projects-and-consents/build-to-the-consent/making-changes-to-your-plans/minor-variations-guidance'],
+ safe:['WorkSafe · 重叠的健康与安全职责','https://www.worksafe.govt.nz/laws-and-regulations/operational-policy-framework/worksafe-positions/overlapping-duties-position/'],
+ procurement:['NZ Government Procurement · 施工采购指南','https://www.procurement.govt.nz/guides/construction-procurement/construction-procurement-guidelines/']
+};
+const raw = [
+['封板前发现防火墙偏离图纸','施工现场','施工','进阶','2023',['standard','roles','consent','act'],
+ '一处仍在营业的历史商铺改造进入封板阶段。承包商向你提交照片，防火分隔墙顶部的贯穿件做法与 consent 图纸不同。分包商说替代产品已到场，今天不封板就会错过租户进场窗口。',
+ '封板前你会采取哪些行动？','拍照并标明位置、图号及施工状态，立即通知现场负责人和委任的 CA，建议该区域暂缓覆盖并通过约定流程升级。请消防顾问核查系统适配、安装证据与检查要求。',
+ '如何让替代方案进入正式审批和合同流程？','请有权限的一方联系 BCA 确认应走 minor variation 还是正式 amendment。同步核对 CA 指示权限及费用、工期通知流程，记录决定并将批准文件纳入竣工档案。',
+ '施工观察、BCA 审批和合同指示是不同职责。适用版本以签署合同及特别条款为准。'],
+['谁能发出变更指示','NZS 3910','施工','基础','2013',['old','cca'],
+ '大学翻新项目采用 NZS 3910:2013。客户代表在现场表示希望增加一面声学隔墙，并告诉承包商当天开工。你受聘负责设计和现场观察，未获授权担任 Engineer to the Contract。',
+ '收到承包商确认邮件后，你怎么回复？','澄清自己所受委任与权限，将请求交由合同指定的 Engineer to the Contract 处理。整理设计需求、可能的审批与接口影响，避免以设计邮件确认开工或承诺价款。',
+ '工期和费用如何进入评估？','保留指示与往来记录，查签署合同的授权、通知和变更估价规定，要求承包商按约提供报价、计划和影响证据。',
+ '2013 版应区分 Engineer 为 Principal 行事与公正履职的场合，具体以已签文件为准。'],
+['需要确认的付款扣减','合同管理','施工','进阶','2023',['cca','standard','roles'],
+ '承包商的付款申报包含尚未验收的设备。客户要求先把整笔金额扣下，一个月后再解释。合同由 CA 与 IC 分别履职。',
+ '你会先核对什么时点和文件？','登记收件和送达信息，核对是否为有效 payment claim、合同及法定回应时限、设备的付款条件和证据，以及谁负责核证和发出 payment schedule。',
+ '如拟认可较低金额，应怎样记录？','提交给有权限的角色及时处理。书面 payment schedule 应识别原申报、载明 scheduled amount，并在扣减时说明计算方式、差额和扣留理由。保留送达证明。',
+ '核证流程和法定付款程序均须处理。参考 Construction Contracts Act 2002 第 20 至 22 条。'],
+['设计施工总包与顾问 novation','采购流程','采购','进阶','—',['procurement','rules'],
+ '校舍翻修拟由传统采购转为 Design & Build。承包商要求项目顾问团队 novate，业主仍希望设计团队为其审阅技术质量。部分消防设计尚未完成。',
+ '在建议 novation 之前，应比较哪些风险？','比较设计成熟度、责任转移时点、谁管理设计合规及变更、业主保留的审查安排和独立性，核对保险、责任边界和未结费用。',
+ '投标文件里要写清楚什么？','明示业主要求、现有资料可依赖程度、设计责任矩阵、顾问合同转移条款与质量验收标准。若业主需要独立检查，明确委任和信息沟通安排。',
+ '采购方式改变责任分配。Novation 的实际效果取决于签署文件。'],
+['专业职责与材料替代','专业职责','设计','进阶','—',['rules','policy','consent'],
+ '一家曾与你合作的供应商希望你推荐其材料。产品没有项目所需的性能证据，供应商提出若成功指定可以给你个人奖励。委托人正在压缩工期。',
+ '当下该如何处理邀约与材料建议？','拒绝个人利益并按事务所程序披露和记录冲突。依据适用性能、证据和可维护性评价替代品，向委托人说明尚未解决的问题。',
+ '缺少相关技术能力时如何推进？','明确专业能力和服务范围，请适当专业顾问评估并记录意见。若涉及 consent，向 BCA 核实程序与所需材料。',
+ '复习 Registered Architects Rules 2006 的职业道德要求，说明利益冲突、能力和客户沟通的关系。'],
+['历史商铺案例的证据链','Case study','注册准备','基础','—',['nzrab','policy','rules'],
+ '你准备选一项历史商铺改造作为 case study。你能找到施工图修订记录，但项目监督建筑师对部分资料的使用范围还未确认，你也未亲自签发现场合同指示。',
+ '怎样写一段能经得起追问的个人贡献？','按背景、个人任务、信息来源、判断、由谁批准、结果及反思组织证据。区分自己完成的工作、团队决定和他人签发的指示。可用脱敏的图纸修订记录支持你的叙述。',
+ '提交前还需要做什么？','按 Pathway 1 当期模板逐项检查覆盖和复杂项目要求。确认资料使用授权与保密范围，按 NZRAB 政策脱敏。对缺少亲历证据的阶段，明确个人参与界限。',
+ '每个判断点记录自己的行动、审批人和证据出处。复习时把它讲成可追问的专业对话。'],
+['运营中建筑的临边风险','施工现场','施工','基础','—',['safe'],
+ '在营业的商场翻修现场，你看到临时围挡被拆除，公众可以接近一处高差。分包商正在搬运材料，承包商现场负责人暂时离场。',
+ '最先做什么？','保持自身安全，立即提醒现场人员和可联系的现场负责人，要求紧急隔离行人并按现场应急流程升级。面临立即危险时优先采取适当的紧急行动。',
+ '事后记录和沟通到什么程度？','记录风险、位置、时间、联系对象、临时措施及复核结果。按实际控制和影响范围与其他 PCBU 协商、合作和协调，并检查后续整改。',
+ 'WorkSafe 强调重叠职责按各方可控制或影响的程度履行。'],
+['工期索赔面临进场限制','合同管理','施工','进阶','2013',['old'],
+ '承包商提交十天延期申请，称业主未按时清空施工区域。同期分包商也缺人。原计划及最新进度表显示部分工作可以重新排序。',
+ '你如何组织事实供决定者判断？','核对可进入日期、通知、基线和更新计划、受影响关键路径、并行延误与缓解行动。用记录区分实际影响和估算，分别分析时间与费用。',
+ '谁应作决定，决定需要说明什么？','按签署合同中的 Engineer 权限与程序处理。记录合同依据、证据、获准天数和重新编制计划的后续要求；避免替未委任的角色决定。',
+ '对照签署的 2013 版、特别条款、通知与 EOT 规定。延期权和费用权应分别分析。'],
+['移交日期与 CCC 文件缺口','合同管理','移交','进阶','2023',['standard','roles','act'],
+ '租户下周准备开业，客户要求马上签发 Practical Completion。大部分工程完成，但验收测试、竣工资料和相关 BCA 文件还有缺项。',
+ '应该怎样分开评估移交与合规？','核实合同对 Practical Completion 的定义、应交资料和证书、剩余缺陷是否妨碍使用。同步检查 CCC 状态及建筑开放要求，向 BCA 核实相关使用安排。',
+ '如何给客户一份可以据以决策的记录？','列出缺项、负责人和完成条件，识别实际可用范围、风险及批准方。由适当合同角色决定核证，记录交付日期和后续缺陷管理。',
+ '合同里程碑与法定合规流程各有自己的依据。核对实际场地与建筑用途。'],
+['投标问询与公平告知','采购流程','采购','基础','—',['procurement','rules'],
+ '一名入围承包商指出招标图纸的结构开洞未出详图，并私下索要你手头的估算。其他投标人未提出这一问题。',
+ '怎样处理技术澄清？','按招标程序登记问题，协调设计资料并通过同一渠道向所有受影响的投标人统一发出澄清或补遗。必要时评估是否需要延期。',
+ '评标时遇到不同范围的报价怎么处理？','根据事先设定的评审方法核查范围、排除项和可比性，记录澄清过程，遵守适用的采购规则和利益冲突要求。',
+ '以适用采购政策、招标条件和书面审计留痕为依据。'],
+['声学需求与机电预算','Case study','设计','进阶','—',['nzrab','policy'],
+ '大学建筑翻新的使用者要求办公室提高谈话隐私。全高隔墙影响回风路径，既有机电预算有限。你负责协调建筑图纸和顾问反馈。',
+ '怎样把需求转成可比较的方案？','明确使用者对隐私的预期，与声学和机电顾问确认性能指标与约束。比较不同隔墙和回风方案的声学效果、消防影响、成本和维护需求。',
+ '哪三类证据可用于注册对话？','选脱敏的用户需求纪要、方案对比或顾问协调记录、批准后的图纸修订。说明你提出或落实了什么、批准方是谁、还有哪些结果未验证。',
+ '以可核实的个人判断和协调过程支持能力展示。'],
+['有争议的书面指示','NZS 3910','施工','进阶','2023',['standard','roles'],
+ '承包商认为 CA 为赶工发出的施工次序指示构成变更。客户要求同一位兼任 IC 的人员直接否决承包商的主张，以免影响预算汇报。',
+ '如何辨认两项职能？','确认当前沟通中是在代表 Principal 发指示，还是以 IC 身份独立处理应由其作的决定。查签署合同的职责分配、通知及争议流程，明确每次沟通的身份。',
+ '在决定书中应记录什么？','列明争议、双方证据、合同依据、原因及可用的后续程序。记录客户要求与可能的利益冲突，保护独立判断。',
+ '2023 版区分 CA 与 IC 职能；查合同确认是否由同一人兼任及具体授权。']
+];
+const cases = raw.map(([title,topic,stage,level,version,refs,background,q1,a1,q2,a2,rationale],index)=>({
+ id:'case-'+(index+1),title,topic,stage,level,version,refs,background,rationale,
+ questions:[{prompt:q1,answer:a1},{prompt:q2,answer:a2},
+ {prompt:'准备一段 60 秒的注册口述。你会用哪份证据说明自己的判断、权限与后续追踪？',answer:'用一条可以追溯的记录说明问题如何发现、你做了什么、谁有权决定、结果怎样验证。若联想到自己的项目，请说明实际参与范围，并标注待核实的证据。'}]
+}));
+
+const complications = [
+ ['记录不完整','现在发现最早的口头沟通未进入项目记录，双方对当时说法有分歧。','在记录被质疑时，哪些同期证据能交叉验证？哪些结论仍应标作待核实？','分别收集原始邮件、会议纪要、图纸发放记录和当事方说明。保留原件与时间线，在最终记录中区分可证实事实、各方说法和待核实事项。'],
+ ['发出文件后收到更正','当日稍晚，顾问通知你正在使用的文件已经被更新，但承包商和业主手上的版本可能不同。','如何确认决策应依据哪个版本，并控制新版的使用？','对照签署合同、正式发放记录和适用的 consent 文件，明确修订的状态及效力。通知受影响各方、收回作废版本，并记录谁确认后续行动。'],
+ ['委任范围有争议','业主要求你代替休假的负责人确认下一步。委任书只有设计服务与有限的观察范围，团队未找到正式授权。','怎样在当日推进协调，同时保留适当的审批路径？','立即说明委任限制，向有批准权的一方核对正式代理安排。可准备事实、技术意见和时限清单，按程序升级并记录临时决定由谁作出。'],
+ ['出现追加要求','就在准备发出决定时，维护团队提出新要求，接受它会改变成本、时间及验收证据。','你怎样界定新增范围和原有义务，并重新取得决定？','用原批准范围和当前合同文件对比新增要求，核实合规、成本、工期和后续维护影响。向有权决定者提交选项并记录书面答复。'],
+ ['证据带有第三方信息','后续复盘需要引用项目记录，其中有租户识别资料与未经批准公开的报价。','怎样保留作为学习或注册证据的价值，同时处理访问权限？','确认资料使用权限，按用途留存必要信息。对用于注册的摘录按 NZRAB 政策核对、去标识并保留授权记录，描述重要判断而不复制多余资料。']
+];
+
+const variants = [
+ ...cases,
+ ...complications.flatMap(([label,add,prompt,answer],i)=>cases.map(c=>({
+  ...c,id:c.id+'-v'+(i+1),title:c.title+' · '+label,level:'进阶',
+  background:c.background+' '+add,questions:[...c.questions.slice(0,2),{prompt,answer}]
+ })))
+];
+
+const weekMs = 604800000;
+const epoch = Date.UTC(2026,10,16);
+function aucklandMonday(now = new Date()) {
+ const d = new Date(new Intl.DateTimeFormat('sv-SE',{timeZone:'Pacific/Auckland',dateStyle:'short'}).format(now)+'T00:00:00Z');
+ d.setUTCDate(d.getUTCDate()-((d.getUTCDay()+6)%7));
+ return d;
+}
+
+const storageKey='nzrab-public-demo-v1';
+const main=document.querySelector('#main'), sync=document.querySelector('#sync');
+const labels={home:'概览',library:'练习库',review:'错题复习',notes:'项目与案例',sources:'官方资料',case:'情境练习'};
+const filters=[['topic','主题'],['stage','项目阶段'],['level','难度'],['version','标准版本'],['status','完成状态']];
+const filterValues={};
+const grades={ungraded:'待自评',again:'需复习',partial:'部分掌握',done:'已掌握'};
+const gradesWeak=['again','partial'];
+const noteTypes=['注册经验','项目记录','Case study 笔记'];
+let book, all, pending=0, failed=false;
+const records=new Map();
+const esc=value=>String(value??'').replace(/[&<>"']/g,x=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[x]));
+const get=(kind,id)=>records.get(kind+':'+id)||{};
+const fmt=s=>s?new Intl.DateTimeFormat('zh-NZ',{timeZone:'Pacific/Auckland',month:'short',day:'numeric',year:'numeric'}).format(new Date(s)):'';
+const version=s=>s==='—'?'无指定 NZS 3910 版本':'NZS 3910:'+s;
+const options=(values,selected,display=x=>x)=>values.map(value=>'<option value="'+esc(value)+'"'+(selected===value?' selected':'')+'>'+esc(display(value))+'</option>').join('');
+const empty=msg=>'<div class="panel empty">'+esc(msg)+'</div>';
+const button=(text,href,style='')=>'<a class="button '+style+'" href="'+href+'">'+text+' <span aria-hidden="true">→</span></a>';
+const tag=(s,type='')=>'<span class="tag '+type+'">'+esc(s)+'</span>';
+const tags=c=>'<div class="tags">'+tag(c.topic)+tag(c.stage)+tag(c.level)+(c.version==='—'?'':tag(version(c.version)))+'</div>';
+const dateToday=()=>new Intl.DateTimeFormat('sv-SE',{timeZone:'Pacific/Auckland',dateStyle:'short'}).format(new Date());
+const intro=(h,p,right='')=>'<div class="title"><div><h1>'+h+'</h1><p>'+p+'</p></div>'+right+'</div>';
+const stats=(title,num)=>'<div class="metric"><b>'+num+'</b><span>'+title+'</span></div>';
+const section=(title,body,tail='')=>'<section class="section"><div class="section-head"><h2>'+title+'</h2>'+tail+'</div>'+body+'</section>';
+const answer=(c,i)=>get('answer',c.id+':'+i);
+function caseStatus(c){
+ const as=c.questions.map((_,i)=>answer(c,i));
+ return as.every(a=>a.text&&a.grade&&a.grade!=='ungraded')?'已完成':as.some(a=>a.text)?'进行中':'未开始';
+}
+function weak(){
+ return all.flatMap(c=>c.questions.map((q,i)=>({c,q,i,a:answer(c,i)}))).filter(({a})=>gradesWeak.includes(a.grade));
+}
+function themes(){
+ const counts=new Map();
+ weak().forEach(({c})=>counts.set(c.topic,(counts.get(c.topic)||0)+1));
+ return [...counts].sort((a,b)=>b[1]-a[1]);
+}
+function notes(){
+ return [...records.entries()].filter(([k,v])=>k.startsWith('note:')&&v.title).map(([k,v])=>({...v,id:k.slice(5)})).sort((a,b)=>String(b.updated).localeCompare(a.updated));
+}
+function card(c){
+ return '<a class="case-card" href="#case/'+esc(c.id)+'">'+tags(c)+'<h3>'+esc(c.title)+'</h3><p>'+esc(c.background)+'</p><div class="card-foot"><span>'+esc(c.week?'周练习 · '+c.week:'专题练习')+'</span><span>'+caseStatus(c)+' →</span></div></a>';
+}
+function listSources(keys){
+ return '<ul class="source-list">'+keys.filter(key=>book.sources[key]).map(key=>{const [label,url]=book.sources[key];return '<li><a href="'+esc(url)+'" target="_blank" rel="noopener">'+esc(label)+' ↗</a></li>';}).join('')+'</ul>';
+}
+function home(){
+ const current=book.items.find(c=>c.week===book.currentWeek);
+ const w=weak(),t=themes(), top=t[0]?.[0];
+ const next=all.find(c=>c.topic===top&&caseStatus(c)!=='已完成'&&c.id!==current?.id);
+ const total=all.filter(c=>caseStatus(c)==='已完成').length, due=w.filter(({a})=>!a.due||a.due<=dateToday()).length;
+ const picks=[...book.items,...all.filter(c=>!c.week)].filter(c=>c.id!==current?.id).slice(0,3);
+ return intro('NZRAB 建筑师注册实务练习','练习项目判断，整理个人证据，为 Professional Conversation 做准备。','<span class="mono muted">'+esc(book.currentWeek)+' 当周</span>')+
+ (current?'<section class="hero"><div><div class="mono">本周情境 / '+esc(current.week)+'</div><h2>'+esc(current.title)+'</h2>'+tags(current)+'<p>'+esc(current.background)+'</p>'+button(caseStatus(current)==='未开始'?'开始本周练习':'继续本周练习','#case/'+current.id,'lime')+'</div><div class="blueprint" aria-hidden="true"><i></i></div></section>':empty('本周题目尚未入库。你可以继续专题练习或复习错题。'))+
+ '<div class="metrics">'+stats('已完成练习',total)+stats('当前薄弱题目',w.length)+stats('今日待复习',due)+stats('项目与案例笔记',notes().length)+'</div>'+
+ section('继续练习','<div class="case-grid">'+picks.map(card).join('')+'</div>','<a href="#library">查看练习库 →</a>')+
+ section('下一步','<div class="split"><div class="panel"><h3>下次练习建议</h3><p>'+(top?'先回顾「'+esc(top)+'」的 '+t[0][1]+' 道薄弱题，重写判断依据与负责人的权限。':'完成一组练习并逐题自评，工作簿会据此显示需要加强的主题。')+'</p><div class="spacer">'+(next?button('练习同主题情境','#case/'+next.id,'light'):button('打开错题复习','#review','light'))+'</div></div><div class="panel"><h3>注册证据</h3><p>用项目笔记记录你做了什么、由谁批准，以及能支持判断的文件。</p><div class="spacer">'+button('打开项目与案例','#notes','light')+'</div></div></div>');
+}
+function library(){
+ return intro('练习库','按注册准备重点筛选每周练习和专题情境。')+
+ '<div class="panel filters">'+filters.map(([key,label])=>{
+  const values=key==='status'?['未开始','进行中','已完成']:[...new Set(all.map(c=>c[key]))];
+  return '<label>'+label+'<select data-filter="'+key+'">'+options(['',...values],filterValues[key]||'',v=>v?key==='version'?version(v):v:'全部')+'</select></label>';
+ }).join('')+'</div><div class="section-head"><span class="meta" id="result-count"></span><button class="button light" type="button" id="clear">清除筛选</button></div><div id="results"></div>';
+}
+function showResults(){
+ const items=all.filter(c=>filters.every(([key])=>!filterValues[key]||filterValues[key]===(key==='status'?caseStatus(c):c[key])));
+ document.querySelector('#result-count').textContent=items.length+' 组练习';
+ document.querySelector('#results').innerHTML=items.length?'<div class="case-grid">'+items.map(card).join('')+'</div>':empty('没有符合当前条件的练习。');
+}
+function caseView(c){
+ const linked=get('links',c.id).ids||[],nt=notes();
+ return '<a class="text-link sticky-link" href="#library">← 返回练习库</a>'+
+ intro(esc(c.title),esc(c.week?'每周练习 · '+c.week:'专题练习'),tag(caseStatus(c),'good'))+tags(c)+
+ '<div class="question-layout"><div><div class="panel"><h2>情境背景</h2><p>'+esc(c.background)+'</p></div>'+
+ c.questions.map((q,i)=>{const a=answer(c,i);return '<form class="panel q" data-kind="answer" data-id="'+c.id+':'+i+'" id="q-'+i+'"><h3><span class="qnum">0'+(i+1)+'</span>'+esc(q.prompt)+'</h3><label class="field">我的作答<textarea name="text" maxlength="7000" required placeholder="写下判断、拟采取的行动与依据">'+esc(a.text)+'</textarea></label><details class="answer"><summary>展开参考答案</summary><p>'+esc(q.answer)+'</p></details><div class="row"><label class="row">我的自评 <select aria-label="自评" name="grade">'+options(Object.keys(grades),a.grade||'ungraded',g=>grades[g])+'</select></label><button class="button">保存作答</button><span class="status" aria-live="polite">'+(a.updated?'上次保存 '+fmt(a.updated):'')+'</span></div>'+(a.due?'<p class="hint">下次复习 '+esc(a.due)+'</p>':'')+'</form>';}).join('')+
+ '<form data-kind="reflection" data-id="'+c.id+'" class="panel q"><h3>练习反思</h3><label class="field">我漏掉的判断或准备核实的事实<textarea name="text" maxlength="7000">'+esc(get('reflection',c.id).text)+'</textarea></label><button class="button">保存反思</button> <span class="status" aria-live="polite"></span></form></div>'+
+ '<aside class="side-stack"><div class="panel"><h3>关键判断依据</h3><div class="tags">'+tag(version(c.version))+'</div><p>'+esc(c.rationale)+'</p><hr><h3>资料与标准</h3>'+listSources(c.refs)+'</div><form class="panel" data-kind="links" data-id="'+c.id+'"><h3>关联我的证据</h3><a class="text-link" href="#notes/new/'+c.id+'">新增笔记并关联 ↗</a><div class="checklist">'+(nt.length?nt.map(n=>'<label><input type="checkbox" name="ids" value="'+esc(n.id)+'" '+(linked.includes(n.id)?'checked':'')+'> <a class="text-link" href="#notes/'+esc(n.id)+'">'+esc(n.title)+'</a><small> · '+esc(n.type)+'</small></label>').join(''):'<p class="hint">添加项目记录或 Case study 笔记后，可把它们关联到这组练习。</p>')+'</div>'+(nt.length?'<button class="button light">保存关联</button> <span class="status" aria-live="polite"></span>':'')+'</form></aside></div>';
+}
+function review(){
+ const w=weak().sort((a,b)=>(a.a.due||'').localeCompare(b.a.due||''));
+ return intro('错题复习','按自评找出薄弱主题，重做后更新掌握状态。')+
+ (w.length?'<div class="panel"><h3>薄弱主题</h3><div class="tags">'+themes().map(([t,n])=>tag(t+' · '+n,'bad')).join('')+'</div><p class="hint">需复习的题目安排在 2 天后，部分掌握的题目安排在 7 天后。</p></div>':'')+
+ section('待复习与错题',w.length?'<div class="table-list">'+w.map(({c,q,i,a})=>'<article class="panel review-entry">'+tag(grades[a.grade],'bad')+' '+tag(!a.due||a.due<=dateToday()?'待复习':'已安排',!a.due||a.due<=dateToday()?'bad':'good')+' <span class="meta">'+esc(a.due)+'</span><h3>'+esc(q.prompt)+'</h3><p class="muted">'+esc(c.title)+' · '+esc(c.topic)+'</p><details class="answer"><summary>查看上次作答</summary><p>'+esc(a.text).replace(/\n/g,'<br>')+'</p></details>'+button('重做或更新自评','#case/'+c.id+'/'+i,'light')+'</article>').join('')+'</div>':empty('还没有错题。在练习中选择「需复习」或「部分掌握」，题目会出现在这里。'));
+}
+function noteView(id,linkCase){
+ const list=notes(), fresh=id==='new', n=fresh?{}:get('note',id);
+ if(id&&!fresh&&!n.title)return empty('未找到这条笔记。');
+ const linked=id&&!fresh?all.filter(c=>(get('links',c.id).ids||[]).includes(id)):[];
+ const field=(name,title,placeholder,area=false)=>'<label class="field">'+title+(area?'<textarea maxlength="3000" name="'+name+'" placeholder="'+placeholder+'">'+esc(n[name])+'</textarea>':'<input maxlength="180" '+(name==='title'?'required ':'')+'name="'+name+'" value="'+esc(n[name])+'" placeholder="'+placeholder+'">')+'</label>';
+ return intro('项目与案例','把练习中的判断和真实项目中可核实的个人贡献连接起来。',button('新增笔记','#notes/new'))+
+ '<div class="note-grid"><div>'+ (list.length?list.map(item=>'<a class="note-item" href="#notes/'+esc(item.id)+'"><b>'+esc(item.title)+'</b><span class="meta">'+esc(item.type)+' · '+esc(item.project||'未填写项目')+'</span></a>').join(''):empty('暂无笔记。可试填一条 示例商铺项目的个人贡献与证据。'))+'</div>'+
+ (id?'<form class="panel" data-kind="note" data-id="'+(fresh?crypto.randomUUID():esc(id))+'" data-case="'+esc(linkCase)+'"><h2>'+(fresh?'新增证据笔记':'编辑笔记')+'</h2><p class="hint">请核对使用授权，按需填写脱敏项目名称与证据索引。</p><label class="field">记录类型<select name="type">'+options(noteTypes,n.type||'Case study 笔记')+'</select></label>'+
+ field('title','笔记标题','例：历史店面改造 · 消防协调')+field('project','项目名称或代号','例：示例商铺项目（脱敏）')+field('competency','拟对应的 NZRAB 能力或阶段','对照当前 Case Study Template')+field('contribution','我的任务与判断','我负责了什么？依据是什么？',true)+field('evidence','文件、审批与结果','记录图纸或纪要索引、决定者、结果及授权状态。',true)+field('reflection','反思与待补证据','我会怎样改进？还应向谁核实？',true)+
+ (linked.length?'<div class="field">已关联练习'+linked.map(c=>'<a class="text-link" href="#case/'+c.id+'">'+esc(c.title)+' →</a>').join('')+'</div>':'')+
+ '<button class="button">'+(linkCase?'保存并关联':'保存笔记')+'</button> <span class="status" aria-live="polite"></span></form>':
+ '<div class="panel"><h3>用示例记录支持你的判断</h3><p>例如，从 虚构的商铺改造的一次图纸修订开始，记录你解决的问题、与顾问的往来、谁批准了方案，以及可引用的脱敏证据。</p></div>')+'</div>';
+}
+function show(){
+ if(!book)return;
+ const [route,id,extra]=location.hash.slice(1).split('/');
+ const page=Object.hasOwn(labels,route)?route:'home';
+ document.querySelector('#crumb').textContent=labels[page];
+ document.querySelectorAll('nav a').forEach(a=>a.getAttribute('href')==='#'+(page==='case'?'library':page)?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
+ if(page==='home')main.innerHTML=home();
+ if(page==='library'){main.innerHTML=library();showResults();}
+ if(page==='case'){const c=all.find(c=>c.id===id);main.innerHTML=c?caseView(c):empty('未找到这组练习。');}
+ if(page==='review')main.innerHTML=review();
+ if(page==='notes')main.innerHTML=noteView(id,extra);
+ if(page==='sources')main.innerHTML=intro('官方资料','核对当期注册模板、签署合同及项目的适用法规。')+'<div class="panel">'+listSources(Object.keys(book.sources))+'</div>';
+ window.scrollTo(0,0);
+ if(page==='case'&&/^\d+$/.test(extra||''))document.querySelector('#q-'+extra)?.scrollIntoView();
+}
+async function save(kind,id,payload){
+ pending++;failed=false;sync.textContent='正在保存…';
+ try{
+  const data={...payload,updated:new Date().toISOString()};
+  const rows=Object.fromEntries(records);
+  rows[kind+':'+id]=data;
+  localStorage.setItem(storageKey,JSON.stringify(rows));
+  records.set(kind+':'+id,data);
+ }catch(error){failed=true;throw error;}
+ finally{pending--;sync.textContent=pending?'正在保存…':failed?'保存失败，请重试':'仅保存在当前浏览器';}
+}
+main.addEventListener('submit',async event=>{
+ const f=event.target, {kind,id,case:linkCase}=f.dataset;
+ if(!kind)return;
+ event.preventDefault();
+ const fd=new FormData(f), p=Object.fromEntries(fd), status=f.querySelector('.status'), submit=f.querySelector('button');
+ submit.disabled=true;status.textContent='';
+ try{
+  if(kind==='answer'){
+   if(!p.text.trim())throw new Error('请先填写你的作答。');
+   if(gradesWeak.includes(p.grade)){
+    const d=new Date(dateToday()+'T00:00:00Z');
+    d.setUTCDate(d.getUTCDate()+(p.grade==='again'?2:7));
+    p.due=d.toISOString().slice(0,10);
+   }
+  }
+  if(kind==='links')p.ids=fd.getAll('ids');
+  if(kind==='note'&&!p.title.trim())throw new Error('请填写笔记标题。');
+  await save(kind,id,p);
+  if(kind==='note'&&linkCase){
+   await save('links',linkCase,{ids:[...new Set([...(get('links',linkCase).ids||[]),id])]});
+   location.hash='case/'+linkCase;
+  }else if(kind==='note'&&location.hash==='#notes/new'){
+   location.hash='notes/'+id;
+  }else if(kind==='answer'){
+   const c=all.find(item=>item.id===id.split(':')[0]);
+   const badge=main.querySelector('.title > .tag');
+   if(badge)badge.textContent=caseStatus(c);
+   let hint=f.querySelector('.hint');
+   if(p.due){
+    if(!hint){hint=document.createElement('p');hint.className='hint';f.append(hint);}
+    hint.textContent='下次复习 '+p.due;
+   }else hint?.remove();
+  }
+  status.textContent='已保存';
+ }catch(error){status.textContent=error.message||'保存失败，请重试。';}
+ finally{submit.disabled=false;}
+});
+main.addEventListener('change',event=>{const key=event.target.dataset.filter;if(key){filterValues[key]=event.target.value;showResults();}});
+main.addEventListener('click',event=>{if(event.target.id==='clear'){for(const [key] of filters)delete filterValues[key];show();}});
+window.addEventListener('hashchange',show);
+async function load(){
+ try{
+  const currentWeek=aucklandMonday().toISOString().slice(0,10);
+  const end=Math.round((+aucklandMonday()-epoch)/weekMs);
+  const items=variants.slice(0,Math.max(0,end+1)).map((item,i)=>({...item,week:new Date(epoch+i*weekMs).toISOString().slice(0,10)})).reverse();
+  let saved={};
+  try{saved=JSON.parse(localStorage.getItem(storageKey)||'{}')||{};}catch{}
+  const entries=Object.entries(saved).map(([key,payload])=>{const i=key.indexOf(':');return {kind:key.slice(0,i),id:key.slice(i+1),payload};});
+  const data={items,cases,sources,currentWeek,entries};
+  book=data;
+  const ids=new Set(book.items.map(c=>c.id));
+  all=[...book.items,...book.cases.filter(c=>!ids.has(c.id))];
+  for(const row of data.entries)records.set(row.kind+':'+row.id,row.payload);
+  sync.textContent='仅保存在当前浏览器';show();
+ }catch(error){sync.textContent='读取失败';main.innerHTML=empty(error.message)+'<p class="spacer"><button class="button" id="retry">重新读取</button></p>';document.querySelector('#retry').onclick=load;}
+}
+load();
+
+</script>
+</head>
+<body>
+<div class="layout">
+<aside class="rail">
+ <a class="brand" href="#home"><span class="mark" aria-hidden="true">◩</span><span>NZRAB<small>实践工作簿</small></span></a>
+ <nav aria-label="工作簿">
+  <a href="#home"><span>▦</span>概览</a><a href="#library"><span>▤</span>练习库</a><a href="#review"><span>↻</span>错题复习</a><a href="#notes"><span>◇</span>项目与案例</a><a href="#sources"><span>↗</span>官方资料</a>
+ </nav>
+ <div class="rail-foot"><span></span> 公开演示 <small>Pacific / Auckland</small></div>
+</aside>
+<div class="body">
+<header class="top"><span>注册准备 <b>/</b> <span id="crumb">概览</span></span><span id="sync" role="status">正在读取演示…</span></header>
+<main id="main"><div class="panel loading">正在读取练习工作簿…</div></main>
+<footer>NZRAB 注册准备工作簿 <span>公开演示只使用模拟情境。记录仅保存在当前浏览器，请勿输入真实客户或项目信息。合同判断请核对签署版本、特别条款与实际委任。</span></footer>
+</div></div>
+</body></html>

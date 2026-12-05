@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="zh-Hans">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ORA — 圆桌</title>
+<style>
+:root{--ink:#14392f;--paper:#f7f6f0;--line:#d9dfd5;--muted:#52665e;--lime:#d9fc80}*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.6 "PingFang SC","Microsoft YaHei",system-ui,sans-serif}button,input,textarea{font:inherit}button{cursor:pointer;color:inherit}button:focus-visible,textarea:focus-visible{outline:3px solid #62871d;outline-offset:3px}.shell{width:min(1110px,calc(100% - 48px));margin:auto}header{border-bottom:1px solid var(--line)}.bar{height:76px;display:flex;align-items:center;justify-content:space-between;gap:16px}.mark{font:900 32px/1 Arial,sans-serif;letter-spacing:-2px;border:0;background:none;padding:0}.mark small{font:600 11px system-ui;letter-spacing:.11em;margin-left:14px}.nav{display:flex;gap:8px}.pill,.nav button{padding:8px 15px;border:1px solid transparent;background:transparent;border-radius:32px;white-space:nowrap}.nav button[aria-pressed=true],.pill[aria-pressed=true]{background:var(--ink);color:white}.hero{position:relative;isolation:isolate;overflow:hidden;min-height:335px;margin-top:30px;padding:49px 55px;border-radius:25px;background:#163e32;color:#fffefa;display:flex;align-items:center}.hero h1{font-size:clamp(41px,6vw,75px);line-height:1.12;letter-spacing:-.065em;margin:0 0 16px}.hero p{color:#e0e9d8;margin:0 0 24px}.action{border:0;background:var(--lime);color:#15382e;font-weight:750;padding:10px 18px;border-radius:32px}.art{z-index:-1;position:absolute;right:9%;top:50%;width:290px;aspect-ratio:1;transform:translateY(-50%) rotate(-22deg);border:1px solid #71987b;border-radius:50%;background:repeating-radial-gradient(circle,transparent 0 29px,#71987b 30px,transparent 31px 48px)}.art:before,.art:after{content:"";position:absolute;border-radius:50%;background:var(--lime);width:40px;height:40px;top:43%;left:-12px}.art:after{width:24px;height:24px;top:13%;left:82%;background:#f4ccb1}.section{margin:40px 0}.heading{display:flex;align-items:end;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-bottom:20px}h2{font-size:30px;letter-spacing:-.04em;margin:0}.filters{display:flex;gap:6px;flex-wrap:wrap}.pill{border-color:var(--line);padding:6px 12px}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.card{background:#fffefa;border:1px solid var(--line);border-radius:18px;overflow:hidden;display:flex;flex-direction:column}.card-top{height:110px;display:grid;place-items:center;overflow:hidden;background:var(--tone)}.symbol{font:45px Georgia,serif;border:1px solid currentColor;width:73px;height:73px;border-radius:50%;display:grid;place-items:center;box-shadow:0 0 0 9px #ffffff49,0 0 0 10px #163e3240}.card-body{padding:17px 20px;display:flex;flex-direction:column;flex:1}.label{color:var(--muted);font-size:12px;font-weight:700}.card h3{margin:5px 0;font-size:20px;line-height:1.35}.card p{margin:3px 0 15px;color:var(--muted)}.card button{align-self:start;margin-top:auto;background:transparent;border:0;padding:4px 0;font-weight:750}.card button:hover,.back:hover{text-decoration:underline}.empty{padding:24px;border:1px dashed var(--line);border-radius:18px;color:var(--muted)}footer{border-top:1px solid var(--line);padding:17px 0 26px;color:var(--muted);font-size:12px}.detail{width:min(740px,100%);margin:28px auto 48px}.back{padding:0;background:none;border:0;margin-bottom:14px}.intro,.thread,.composer{background:#fffefa;border:1px solid var(--line);padding:22px;border-radius:18px;margin-bottom:14px}.intro h1{margin:4px 0;font-size:clamp(28px,6vw,45px);line-height:1.15}.prompt{background:#eef4df;border-radius:12px;padding:12px 14px;margin:14px 0}.thread h2{font-size:21px}.post{display:flex;gap:12px;padding:14px 0;border-bottom:1px solid var(--line)}.post:last-child{border:0;padding-bottom:0}.avatar{display:grid;place-items:center;width:36px;height:36px;flex:none;background:#e4edcc;border-radius:50%;font-weight:800}.post p{white-space:pre-wrap;overflow-wrap:anywhere;margin:2px 0}.composer label{display:block;font-weight:750}.composer textarea{width:100%;margin:8px 0;min-height:94px;padding:10px;border:1px solid var(--line);border-radius:10px;resize:vertical}.composer .bottom{display:flex;align-items:center;justify-content:space-between;gap:10px}.notice{color:var(--muted);font-size:13px}.row{display:flex;gap:10px;align-items:center;flex-wrap:wrap}.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}@media(max-width:760px){.grid{grid-template-columns:repeat(2,1fr)}.hero{padding:35px;min-height:290px}.art{right:-106px;opacity:.42}}@media(max-width:480px){.shell{width:calc(100% - 28px)}.mark small{display:none}.hero{padding:24px;margin-top:16px;min-height:280px}.hero h1{font-size:43px}.hero p{max-width:205px}.grid{grid-template-columns:1fr}.bar{height:62px}.intro,.thread,.composer{padding:16px}}
+</style>
+<header><div class="shell bar"><button class="mark" id="home" aria-label="ORA 首页">0RΛ<small>THE ROUNDTABLE</small></button><nav class="nav" aria-label="主要导航"><button id="discover" aria-pressed="true">发现圆桌</button><button id="mine" aria-pressed="false">我的圆桌</button></nav></div></header>
+<main class="shell" id="app" tabindex="-1"></main>
+<footer><div class="shell">ORA 互动原型 · 示例讨论与本机记录</div></footer>
+<div id="announcement" role="status" class="sr"></div>
+<script>
+const rooms = [
+  { id:'work', group:'工作与成长', title:'转行之后，怎么重新介绍自己？', description:'聊聊那些跨行业后依然有用的技能。', tone:'#e5edc9', icon:'↗', prompt:'如果只用一句话介绍自己，你会留下哪一段经历？', posts:[['林宁','我会先说我最擅长解决什么问题，再说我以前的职位。'],['Mia','以前做活动，后来做产品。我发现把一堆不确定的需求整理成下一步，这个能力一直都在。']] },
+  { id:'city', group:'城市与生活', title:'一座城市，在哪里最容易遇见人？', description:'从街角咖啡店到公共长椅，分享你愿意多待一会儿的地方。', tone:'#f2d2bf', icon:'✳', prompt:'说一个你想到就愿意再去走走的公共空间。', posts:[['小周','我喜欢周末的社区市集，同一个摊位去了几次就会聊起来。'],['Anya','图书馆门口的阶梯，下班时总有人在那里吃点东西或者等朋友。']] },
+  { id:'make', group:'设计与创作', title:'把一个还没做完的点子带来', description:'交流进行中的小项目，给彼此一个能马上试的建议。', tone:'#d7e2ec', icon:'◇', prompt:'你在做什么？现在卡在哪个具体决定上？', posts:[['嘉禾','我在做一个社区活动日历，正在想先按日期还是按步行距离排序。'],['Mia','可以用三条活动做一个小测试，先看大家打开日历的第一个动作。']] }
+];
+const app = document.querySelector('#app');
+const announce = document.querySelector('#announcement');
+const discover = document.querySelector('#discover');
+const mine = document.querySelector('#mine');
+const key = 'ora-roundtables-v1';
+let records = {};
+try { records = JSON.parse(localStorage.getItem(key) || '{}') || {}; } catch {}
+let view = 'discover';
+let filter = '全部';
+let activeRoom = null;
+
+function save(message) {
+  try {
+    localStorage.setItem(key, JSON.stringify(records));
+    announce.textContent = message;
+  } catch {
+    announce.textContent = message + '。浏览器未能保存，刷新后可能丢失。';
+  }
+}
+
+function recordFor(room) {
+  return records[room.id] || { joined:false, posts:[] };
+}
+
+function render() {
+  discover.setAttribute('aria-pressed', String(view === 'discover'));
+  mine.setAttribute('aria-pressed', String(view === 'mine'));
+  if (activeRoom) {
+    renderRoom(activeRoom);
+    return;
+  }
+  const visibleRooms = rooms.filter(room => view === 'mine'
+    ? recordFor(room).joined || recordFor(room).posts.length
+    : filter === '全部' || room.group === filter);
+  const filters = ['全部', ...rooms.map(room => room.group)];
+  app.innerHTML = `
+    ${view === 'discover' ? `<section class="hero"><div class="art" aria-hidden="true"></div><div><h1>让对话发生。</h1><p>找一个感兴趣的话题，坐下来聊聊。</p><button class="action" id="browse">探索圆桌 ↓</button></div></section>` : ''}
+    <section class="section" id="roundtables"><div class="heading"><h2 tabindex="-1">${view === 'discover' ? '正在讨论' : '我的圆桌'}</h2>
+    ${view === 'discover' ? `<div class="filters" aria-label="筛选主题">${filters.map(item => `<button class="pill" data-filter="${item}" aria-pressed="${filter === item}">${item}</button>`).join('')}</div>` : ''}</div>
+    <div class="grid">${visibleRooms.map(room => `<article class="card"><div class="card-top" style="--tone:${room.tone}"><span class="symbol" aria-hidden="true">${room.icon}</span></div><div class="card-body"><span class="label">${room.group}${recordFor(room).joined ? ' · 已加入' : ''}</span><h3>${room.title}</h3><p>${room.description}</p><button data-room="${room.id}" aria-label="进入圆桌：${room.title}">进入圆桌 ↗</button></div></article>`).join('')}</div>
+    ${visibleRooms.length ? '' : '<p class="empty">加入过或发过言的圆桌会出现在这里。</p>'}</section>`;
+}
+
+function renderRoom(room) {
+  const record = recordFor(room);
+  app.innerHTML = `<section class="detail"><button class="back" id="back">← ${view === 'mine' ? '我的圆桌' : '发现圆桌'}</button>
+    <div class="intro"><span class="label">${room.group} · 示例圆桌</span><h1>${room.title}</h1><p>${room.description}</p>
+    <div class="prompt"><strong>开场问题</strong><div>${room.prompt}</div></div>
+    <div class="row">${record.joined ? '<span>已加入</span><button class="pill" id="leave">退出圆桌</button>' : '<button class="action" id="join">加入圆桌</button>'}</div></div>
+    <section class="thread"><h2>讨论</h2><div id="posts"></div></section>
+    ${record.joined ? '<form class="composer" id="composer"><label for="reply">说说你的想法</label><textarea id="reply" required maxlength="500" placeholder="可以从回答开场问题开始"></textarea><div class="bottom"><span class="notice">发言仅保存在此浏览器</span><button class="action" type="submit">发送</button></div></form>' : '<p class="notice">可以先浏览讨论，加入后就能发言。</p>'}
+    </section>`;
+  const posts = [...room.posts, ...record.posts.map(post => ['你', post])];
+  const container = app.querySelector('#posts');
+  for (const [author, message] of posts) {
+    const entry = document.createElement('article');
+    entry.className = 'post';
+    const avatar = document.createElement('span');
+    avatar.className = 'avatar';
+    avatar.setAttribute('aria-hidden','true');
+    avatar.textContent = author[0];
+    const content = document.createElement('div');
+    const name = document.createElement('strong');
+    name.textContent = author;
+    const text = document.createElement('p');
+    text.textContent = message;
+    content.append(name, text);
+    entry.append(avatar, content);
+    container.append(entry);
+  }
+}
+
+function navigate(destination) {
+  view = destination;
+  activeRoom = null;
+  render();
+  window.scrollTo(0, 0);
+  app.focus({preventScroll:true});
+}
+
+document.querySelector('#home').onclick = () => { filter = '全部'; navigate('discover'); };
+discover.onclick = () => navigate('discover');
+mine.onclick = () => navigate('mine');
+
+app.addEventListener('click', event => {
+  const button = event.target.closest('button');
+  if (!button) return;
+  if (button.dataset.filter) {
+    filter = button.dataset.filter;
+    render();
+    app.querySelector('[aria-pressed="true"]').focus();
+  } else if (button.dataset.room) {
+    activeRoom = rooms.find(room => room.id === button.dataset.room);
+    render();
+    window.scrollTo(0, 0);
+    app.focus({preventScroll:true});
+  } else if (button.id === 'back') {
+    const roomId = activeRoom.id;
+    activeRoom = null;
+    render();
+    (app.querySelector(`[data-room="${roomId}"]`) || app.querySelector('h2')).focus();
+  } else if (button.id === 'browse') {
+    app.querySelector('#roundtables h2').focus();
+  } else if (button.id === 'join' || button.id === 'leave') {
+    const joined = button.id === 'join';
+    records[activeRoom.id] = { ...recordFor(activeRoom), joined };
+    save(joined ? '已加入圆桌' : '已退出圆桌');
+    render();
+    app.querySelector(joined ? '#reply' : '#join').focus();
+  }
+});
+
+app.addEventListener('submit', event => {
+  event.preventDefault();
+  if (event.target.id !== 'composer' || !activeRoom) return;
+  const reply = app.querySelector('#reply');
+  const message = reply.value.trim();
+  if (!message) {
+    reply.setCustomValidity('请输入发言内容。');
+    reply.reportValidity();
+    return;
+  }
+  const record = recordFor(activeRoom);
+  if (!record.joined) return;
+  record.posts.push(message);
+  records[activeRoom.id] = record;
+  save('发言已添加');
+  render();
+  app.querySelector('#reply').focus();
+});
+app.addEventListener('input', event => {
+  if (event.target.id === 'reply') event.target.setCustomValidity('');
+});
+render();
+
+</script>
+</html>
